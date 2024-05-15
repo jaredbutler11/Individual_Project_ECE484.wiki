@@ -65,6 +65,5 @@ IR Sensor - $9.99 (2)
 ### Youtube Link
 https://www.youtube.com/shorts/_XN6GvY_ujE
 
-### Photos
+### Photo
 https://github.com/jaredbutler11/Individual_Project_ECE484/blob/main/IMG_2622.JPG
-https://github.com/jaredbutler11/Individual_Project_ECE484/blob/main/IMG_2706.JPG
