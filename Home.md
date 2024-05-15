@@ -10,4 +10,5 @@ When the game starts a countdown begins. It will count down from 5 seconds then 
 https://www.youtube.com/shorts/_XN6GvY_ujE
 
 ### Photos
-
+https://github.com/jaredbutler11/Individual_Project_ECE484/blob/main/IMG_2622.JPG
+https://github.com/jaredbutler11/Individual_Project_ECE484/blob/main/IMG_2706.JPG
